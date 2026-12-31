@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main id="experience">
+
+    <video
+      id="backgroundVideo"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+    >
+      <source src="videos/video.mp4" type="video/mp4">
+    </video>
+
+    <canvas id="fireworks"></canvas>
+
+    <div class="controls">
+      <button id="soundButton" aria-label="Enable sound">
+        <svg id="soundIcon" viewBox="0 0 24 24">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+          <path d="M16 9l5 6m0-6l-5 6"/>
+        </svg>
+        <span id="soundText">Sound On</span>
+      </button>
+
+      <button id="fullscreenButton" aria-label="Fullscreen">
+        <svg viewBox="0 0 24 24">
+          <path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="startScreen">
+      <button id="startButton">ENTER EXPERIENCE</button>
+      <p>Tap to begin</p>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
